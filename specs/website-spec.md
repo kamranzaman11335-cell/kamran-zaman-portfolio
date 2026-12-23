@@ -1,0 +1,47 @@
+# Spec: Kamran Zaman — Portfolio Website
+
+## Goal
+A one-page portfolio that shows who Kamran Zaman is, shows his live work, lists his services and prices, and makes it easy for a shop or small business owner to send a WhatsApp message and start a project.
+
+## Audience
+Shopkeepers, small business owners and service businesses in Karachi, Pakistan. Most will open the page on a phone.
+
+## Sections (in this order)
+1. Header: brand "Kamran Zaman — Website Designer", nav links (Work, Services, Process, Contact), WhatsApp button; sticky with a border after scroll
+2. Hero: eyebrow "Karachi, Pakistan · Available for new projects", headline, one-line intro, 2 buttons ("Start on WhatsApp", "See my work"), phone mockup, 2 feature cards
+3. Marquee: store websites, landing pages, business websites, mobile friendly, fast loading, WhatsApp orders
+4. Work: Vestra Garments Store card (screenshot, description, feature list, "Visit live website" button to the Vercel link) + 3 cards ("Your store could be next", "Coming soon" Boutique/Salon, "Coming soon" Restaurant/Cafe)
+5. Services: 4 cards with starting prices in PKR — Store Website Rs. 25,000 · Business Website Rs. 20,000 · Landing Page Rs. 12,000 · Website Refresh Rs. 15,000; plus a note that domain and hosting are paid by the client
+6. Why work with me: mobile first, WhatsApp orders ready, fast and light, fixed price and date
+7. Process: 4 steps — share details, show a plan, build the site, changes and go live
+8. Contact: big WhatsApp button (0347 3027130), Call button, name and city
+9. Footer: brand, © year, "Back to top" link
+10. Floating WhatsApp button on every screen
+
+## Design
+- Dark background (`#0f1115`), light text, one warm orange accent (`#e8a15d`)
+- Fonts: Fraunces (headings) and Inter (body), loaded from Google Fonts
+- Smooth scrolling, small hover effects, no heavy animation
+- Fully responsive: phone (360px), tablet (768px), laptop (1280px)
+
+## Content rules
+- Real name, real city, real WhatsApp number and real live links only
+- No fake reviews, no fake stats, no fake client names
+- All prices in PKR
+
+## Out of scope
+- No backend, no database, no contact form that sends email
+- No login, no payments, no online shop checkout
+- No analytics or tracking scripts
+
+## Acceptance criteria (the site is DONE when...)
+- [x] All sections exist and the nav links scroll to them
+- [x] It looks good at 360px, 768px and 1280px width
+- [x] No errors in the browser console
+- [x] Every image has alt text
+- [x] Page title and meta description are set
+- [x] Every WhatsApp button opens chat with the prefilled message
+- [x] "Visit live website" opens the live Vestra Garments Store link
+- [x] The site is live on the internet and opens on a phone
+- [x] The code is on a public GitHub repository with a clear commit history
+- [x] The live link is added to the GitHub repository About section
