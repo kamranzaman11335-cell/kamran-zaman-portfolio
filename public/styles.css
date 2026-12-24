@@ -275,6 +275,28 @@ h2 {
 .app-chips i { font-style: normal; font-size: 11px; font-weight: 600; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.16); color: #dbe2f7; }
 .project-app .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
 
+/* Store shot (Vestra) */
+.store-shot {
+  background: linear-gradient(160deg, #f6ecdf 0%, #e8d6c0 100%);
+  border-color: rgba(120, 80, 40, 0.2);
+  padding: 24px;
+  min-height: 280px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  color: #1a1410;
+}
+.store-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 8px; }
+.store-logo { font-family: var(--serif); font-size: 20px; font-weight: 600; letter-spacing: 0.1em; }
+.store-dot { color: #b8632c; }
+.store-nav { display: flex; gap: 10px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #7a6653; }
+.store-nav i { font-style: normal; }
+.store-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #b8632c; margin-top: 6px; }
+.store-title { font-family: var(--serif); font-size: 34px; line-height: 1.05; font-weight: 600; }
+.store-title em { display: block; font-style: italic; color: #b8632c; }
+.store-copy { font-size: 12.5px; line-height: 1.45; color: #5c4c3d; max-width: 30ch; }
+.store-btn { margin-top: auto; background: #1a1512; color: #f7efe4; font-size: 11.5px; font-weight: 600; padding: 9px 16px; border-radius: 999px; }
+.store-btn b { font-weight: 600; }
+.store-shot .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
+
 .project-info { padding: 8px 8px 8px 0; }
 .project-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .chip {
@@ -436,8 +458,9 @@ h2 {
   .project-featured { padding: 16px; border-radius: 20px; }
   .app-shot { padding: 20px; min-height: 240px; }
   .app-title { font-size: 24px; }
-  .app-chips { padding-right: 0; }
-  .project-app .project-badge { top: 14px; bottom: auto; left: 14px; right: auto; }
+  .store-shot { padding: 18px; min-height: 240px; }
+  .store-title { font-size: 28px; }
+  .store-nav { display: none; }
   .service-grid, .steps, .project-grid { grid-template-columns: 1fr; }
   .marquee-track { font-size: 17px; gap: 20px; }
   .btn { width: 100%; }
