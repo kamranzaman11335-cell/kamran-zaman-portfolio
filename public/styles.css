@@ -461,6 +461,7 @@ h2 {
   .store-shot { padding: 18px; min-height: 240px; }
   .store-title { font-size: 28px; }
   .store-nav { display: none; }
+  .store-shot .project-badge { top: 14px; bottom: auto; right: 14px; left: auto; }
   .service-grid, .steps, .project-grid { grid-template-columns: 1fr; }
   .marquee-track { font-size: 17px; gap: 20px; }
   .btn { width: 100%; }
