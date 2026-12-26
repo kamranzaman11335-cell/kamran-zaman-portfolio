@@ -297,6 +297,27 @@ h2 {
 .store-btn b { font-weight: 600; }
 .store-shot .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
 
+/* Quran shot (Noor-e-Quran Academy) */
+.quran-shot {
+  background: radial-gradient(circle at 82% 8%, rgba(212, 175, 55, 0.3), transparent 55%), linear-gradient(160deg, #f7f1e3 0%, #e9dfc8 100%);
+  border-color: rgba(20, 83, 45, 0.25);
+  padding: 24px;
+  min-height: 280px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  color: #10331f;
+}
+.quran-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 8px; }
+.quran-logo { display: inline-flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 19px; font-weight: 600; color: #14532d; }
+.quran-mark { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 12px 12px 18px 18px; background: #14532d; color: #f0d48a; font-size: 16px; line-height: 1; padding-bottom: 3px; }
+.quran-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8a6a1f; margin-top: 6px; }
+.quran-title { font-family: var(--serif); font-size: 31px; line-height: 1.06; font-weight: 600; max-width: 15ch; }
+.quran-title em { display: block; font-style: italic; color: #b8860b; font-weight: 500; }
+.quran-copy { font-size: 12.5px; line-height: 1.45; color: #4a5a4d; max-width: 32ch; }
+.quran-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 10px; padding-right: 96px; }
+.quran-chips i { font-style: normal; font-size: 11px; font-weight: 600; padding: 6px 11px; border-radius: 999px; border: 1px solid rgba(20, 83, 45, 0.28); color: #14532d; background: rgba(255, 255, 255, 0.45); }
+.quran-chips i.quran-free { background: #14532d; color: #f7f1e3; border-color: #14532d; }
+.quran-shot .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
+
 .project-info { padding: 8px 8px 8px 0; }
 .project-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .chip {
@@ -462,6 +483,8 @@ h2 {
   .store-title { font-size: 28px; }
   .store-nav { display: none; }
   .store-shot .project-badge { top: 14px; bottom: auto; right: 14px; left: auto; }
+  .quran-shot { padding: 18px; min-height: 250px; }
+  .quran-title { font-size: 26px; }
   .service-grid, .steps, .project-grid { grid-template-columns: 1fr; }
   .marquee-track { font-size: 17px; gap: 20px; }
   .btn { width: 100%; }

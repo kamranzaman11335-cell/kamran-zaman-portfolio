@@ -3,11 +3,11 @@
 One-page portfolio for **Kamran Zaman**, a website designer in Karachi, Pakistan. It shows his live work, his services and prices, and makes it easy for a business owner to start a project on WhatsApp.
 
 **Live link:** https://kamran-zaman-portfolio-4evmis.freebuff.site
-**Featured work:** [Vestra Garments Store](https://vestra-garments-store-vercel.vercel.app)
+**Featured work:** [Vestra Garments Store](https://vestra-garments-store-vercel.vercel.app) · [Bijli Alert](https://bijli-alert-one.vercel.app) · [Noor-e-Quran Academy](https://noor-e-quran-academy-rho.vercel.app)
 
 ## What is on the page
 - Hero with a clear offer and a WhatsApp button
-- Work section with the live Vestra Garments Store sample
+- Work section with live projects: Vestra Garments Store, Bijli Alert and Noor-e-Quran Academy
 - Services with starting prices in PKR (Store, Business, Landing Page, Website Refresh)
 - Why work with me, and a simple 4-step process
 - Contact on WhatsApp and by call (0347 3027130)
