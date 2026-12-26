@@ -19,15 +19,20 @@
         <span class="brand-mark">KZ</span>
         <span class="brand-text">Kamran Zaman<small>Website Designer</small></span>
       </a>
-      <nav class="nav" aria-label="Main">
+      <nav class="nav" id="main-nav" aria-label="Main">
         <a href="#work">Work</a>
         <a href="#services">Services</a>
         <a href="#process">Process</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="btn btn-small btn-primary header-cta" href="https://wa.me/923473027130?text=Assalam-o-Alaikum%20Kamran%2C%20mujhe%20apne%20business%20ke%20liye%20website%20banwani%20hai." target="_blank" rel="noopener">
-        WhatsApp
-      </a>
+      <div class="header-actions">
+        <a class="btn btn-small btn-primary header-cta" href="https://wa.me/923473027130?text=Assalam-o-Alaikum%20Kamran%2C%20mujhe%20apne%20business%20ke%20liye%20website%20banwani%20hai." target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -343,6 +348,19 @@
     document.getElementById('year').textContent = new Date().getFullYear();
     const header = document.querySelector('.site-header');
     addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 10), { passive: true });
+
+    const nav = document.getElementById('main-nav');
+    const menuBtn = document.querySelector('.menu-toggle');
+    const setMenu = (open) => {
+      header.classList.toggle('nav-open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    menuBtn.addEventListener('click', () => setMenu(!header.classList.contains('nav-open')));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+    document.addEventListener('click', (e) => { if (!header.contains(e.target)) setMenu(false); });
+    window.matchMedia('(min-width: 721px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
   </script>
 </body>
 </html>
