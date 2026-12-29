@@ -1,0 +1,19 @@
+name: import-site
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract files
+        run: curl -sL https://paste.c-net.org/CousinsMaclaren -o /tmp/pf.tar && tar xzf /tmp/pf.tar -C .
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/index.html public/styles.css specs/website-spec.md README.md
+          git diff --cached --quiet || git commit -m "Change portfolio pricing to hourly rate ($10-15 per hour)"
+          git push
