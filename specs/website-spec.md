@@ -11,8 +11,8 @@ Shopkeepers, small business owners and service businesses in Karachi, Pakistan. 
 2. Hero: eyebrow "Karachi, Pakistan · Available for new projects", headline, one-line intro, 2 buttons ("Start on WhatsApp", "See my work"), phone mockup, 2 feature cards
 3. Marquee: store websites, landing pages, business websites, mobile friendly, fast loading, WhatsApp orders
 4. Work: Vestra Garments Store card (preview, description, feature list, "Visit live website" button to the Vercel link); Bijli Alert app card ("Open live app" button); Noor-e-Quran Academy card (English + Urdu Quran classes website for Qari Muhammad Yousuf, "Visit live website" button to https://noor-e-quran-academy-rho.vercel.app); + 3 cards ("Your store could be next", "Coming soon" Boutique/Salon, "Coming soon" Restaurant/Cafe)
-5. Services: 4 cards with starting prices in PKR — Store Website Rs. 25,000 · Business Website Rs. 20,000 · Landing Page Rs. 12,000 · Website Refresh Rs. 15,000; plus a note that domain and hosting are paid by the client
-6. Why work with me: mobile first, WhatsApp orders ready, fast and light, fixed price and date
+5. Services: 4 cards (Store Website, Business Website, Landing Page, Website Refresh) with no fixed prices; one hourly-rate box: $10–15 per hour, total depends on the hours the project takes, paid when the work is done, no advance payment; plus a note that domain and hosting are paid by the client
+6. Why work with me: mobile first, WhatsApp orders ready, fast and light, clear hours and total before start
 7. Process: 4 steps — share details, show a plan, build the site, changes and go live
 8. Contact: big WhatsApp button (0347 3027130), Call button, name and city
 9. Footer: brand, © year, "Back to top" link
@@ -27,7 +27,7 @@ Shopkeepers, small business owners and service businesses in Karachi, Pakistan. 
 ## Content rules
 - Real name, real city, real WhatsApp number and real live links only
 - No fake reviews, no fake stats, no fake client names
-- All prices in PKR
+- Prices in USD, charged per hour ($10–15/hour); no fixed project prices and no advance payment
 
 ## Out of scope
 - No backend, no database, no contact form that sends email

@@ -2,13 +2,13 @@
 
 One-page portfolio for **Kamran Zaman**, a website designer in Karachi, Pakistan. It shows his live work, his services and prices, and makes it easy for a business owner to start a project on WhatsApp.
 
-**Live link:** https://kamran-zaman-portfolio-4evmis.freebuff.site
+**Live link:** https://kamran-zaman-portfolio.vercel.app (also on Freebuff: https://kamran-zaman-portfolio-4evmis.freebuff.site)
 **Featured work:** [Vestra Garments Store](https://vestra-garments-store-vercel.vercel.app) · [Bijli Alert](https://bijli-alert-one.vercel.app) · [Noor-e-Quran Academy](https://noor-e-quran-academy-rho.vercel.app)
 
 ## What is on the page
 - Hero with a clear offer and a WhatsApp button
 - Work section with live projects: Vestra Garments Store, Bijli Alert and Noor-e-Quran Academy
-- Services with starting prices in PKR (Store, Business, Landing Page, Website Refresh)
+- Services (Store, Business, Landing Page, Website Refresh) with a simple hourly rate: $10–15 per hour
 - Why work with me, and a simple 4-step process
 - Contact on WhatsApp and by call (0347 3027130)
 - Floating WhatsApp button on every screen, fully responsive
@@ -42,7 +42,7 @@ The live site runs on **Freebuff Sites**. `deploy.json` tells it to serve the `p
 On **Vercel**, import this repo and set Root Directory to `public`; the framework preset is "Other".
 
 ## Easy updates
-- **Prices:** edit the `.service-price` lines in `public/index.html`.
+- **Hourly rate:** edit the `.rate-box` block in `public/index.html`.
 - **WhatsApp number:** search for `923473027130` in `public/index.html`.
 - **New sample project:** add a screenshot to `public/assets/` and copy the Vestra card in the Work section.
 - **Colours and fonts:** edit the variables at the top of `public/styles.css`.
