@@ -337,6 +337,29 @@ h2 {
 .quran-chips i.quran-free { background: #14532d; color: #f7f1e3; border-color: #14532d; }
 .quran-shot .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
 
+/* Salon shot (Nazm Salon & Studio) */
+.salon-shot {
+  background: radial-gradient(circle at 85% 10%, rgba(246, 231, 227, 0.2), transparent 55%), linear-gradient(160deg, #3a1830 0%, #2a1020 70%);
+  border-color: rgba(246, 231, 227, 0.2);
+  padding: 24px;
+  min-height: 280px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  color: #f6e7e3;
+}
+.salon-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 8px; }
+.salon-logo { display: flex; flex-direction: column; font-family: var(--serif); font-size: 20px; font-weight: 600; line-height: 1.1; }
+.salon-logo small { font-family: var(--sans); font-size: 9.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #e3b8aa; }
+.salon-nav { display: flex; gap: 10px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #d3b6ad; }
+.salon-nav i { font-style: normal; }
+.salon-urdu { font-size: 15px; line-height: 1.9; color: #e8c4a8; margin-top: 4px; }
+.salon-title { font-family: var(--serif); font-size: 31px; line-height: 1.06; font-weight: 600; max-width: 16ch; }
+.salon-title em { display: block; font-style: italic; color: #e8c4a8; font-weight: 500; }
+.salon-copy { font-size: 12.5px; line-height: 1.45; color: #cbb0a8; max-width: 34ch; }
+.salon-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 10px; padding-right: 96px; }
+.salon-chips i { font-style: normal; font-size: 11px; font-weight: 600; padding: 6px 11px; border-radius: 999px; border: 1px solid rgba(246, 231, 227, 0.3); color: #f6e7e3; background: rgba(255, 255, 255, 0.06); }
+.salon-chips i.salon-strong { background: #f6e7e3; color: #2a1020; border-color: #f6e7e3; }
+.salon-shot .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
+
 .project-info { padding: 8px 8px 8px 0; }
 .project-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .chip {
@@ -531,6 +554,9 @@ h2 {
   .store-shot .project-badge { top: 14px; bottom: auto; right: 14px; left: auto; }
   .quran-shot { padding: 18px; min-height: 250px; }
   .quran-title { font-size: 26px; }
+  .salon-shot { padding: 18px; min-height: 250px; }
+  .salon-title { font-size: 26px; }
+  .salon-nav { display: none; }
   .service-grid, .steps, .project-grid { grid-template-columns: 1fr; }
   .marquee-track { font-size: 17px; gap: 20px; }
   .btn { width: 100%; }
