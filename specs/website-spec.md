@@ -14,7 +14,7 @@ Shopkeepers, small business owners and service businesses in Karachi, Pakistan. 
 5. Services: 4 cards (Store Website, Business Website, Landing Page, Website Refresh) with no fixed prices; one hourly-rate box: $10–15 per hour, total depends on the hours the project takes, paid when the work is done, no advance payment; plus a note that domain and hosting are paid by the client
 6. Why work with me: mobile first, WhatsApp orders ready, fast and light, clear hours and total before start
 7. Process: 4 steps — share details, show a plan, build the site, changes and go live
-8. Contact: big WhatsApp button (0347 3027130), Call button, name and city
+8. Contact: big WhatsApp button (0347 3027130), Call button (0318 5593973), name and city
 9. Footer: brand, © year, "Back to top" link
 10. Floating WhatsApp button on every screen
 
