@@ -360,6 +360,29 @@ h2 {
 .salon-chips i.salon-strong { background: #f6e7e3; color: #2a1020; border-color: #f6e7e3; }
 .salon-shot .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
 
+/* QID shot (Quetta Ice Depot) */
+.qid-shot {
+  background: radial-gradient(circle at 85% 8%, rgba(147, 205, 255, 0.28), transparent 55%), linear-gradient(160deg, #0e3554 0%, #081e33 70%);
+  border-color: rgba(190, 226, 255, 0.24);
+  padding: 24px;
+  min-height: 280px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  color: #eaf4fb;
+}
+.qid-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 8px; }
+.qid-logo { display: inline-flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 19px; font-weight: 600; color: #ffffff; }
+.qid-mark { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 10px 10px 16px 16px; background: #8fd0ff; color: #08243c; font-size: 16px; line-height: 1; padding-bottom: 3px; }
+.qid-nav { display: flex; gap: 10px; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #b5d6ee; }
+.qid-nav i { font-style: normal; }
+.qid-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8fd0ff; margin-top: 6px; }
+.qid-title { font-family: var(--serif); font-size: 31px; line-height: 1.06; font-weight: 600; max-width: 16ch; }
+.qid-title em { display: block; font-style: italic; color: #9bd8ff; font-weight: 500; }
+.qid-copy { font-size: 12.5px; line-height: 1.45; color: #bcd6e8; max-width: 34ch; }
+.qid-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 10px; padding-right: 96px; }
+.qid-chips i { font-style: normal; font-size: 11px; font-weight: 600; padding: 6px 11px; border-radius: 999px; border: 1px solid rgba(190, 226, 255, 0.32); color: #eaf4fb; background: rgba(255, 255, 255, 0.06); }
+.qid-chips i.qid-strong { background: #eaf4fb; color: #08243c; border-color: #eaf4fb; }
+.qid-shot .project-badge { top: auto; bottom: 14px; right: 14px; left: auto; }
+
 .project-info { padding: 8px 8px 8px 0; }
 .project-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .chip {
@@ -557,6 +580,9 @@ h2 {
   .salon-shot { padding: 18px; min-height: 250px; }
   .salon-title { font-size: 26px; }
   .salon-nav { display: none; }
+  .qid-shot { padding: 18px; min-height: 250px; }
+  .qid-title { font-size: 26px; }
+  .qid-nav { display: none; }
   .service-grid, .steps, .project-grid { grid-template-columns: 1fr; }
   .marquee-track { font-size: 17px; gap: 20px; }
   .btn { width: 100%; }
